@@ -8,7 +8,7 @@ import org.jetbrains.annotations.ApiStatus;
 
 public abstract class WrapperCommonClientPluginMessage<T extends WrapperCommonClientPluginMessage<T>> extends PacketWrapper<T> {
 
-    protected static final int MAX_PAYLOAD_BYTES = Integer.getInteger("packetevents.max-custom-payload-bytes", 32767);
+    protected static final int MAX_PAYLOAD_BYTES = Integer.getInteger("packetevents.max-custom-payload-bytes", 16777216);
 
     protected String channelName;
     protected byte[] data;
